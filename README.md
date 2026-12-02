@@ -146,7 +146,6 @@ o	Y1
 The waveform should agree with the truth table.
 
 ## Expected Result
-<img width="1920" height="1080" alt="Screenshot 2026-11-19 154351" src="https://github.com/user-attachments/assets/ef346fdf-02f9-49c1-ae49-64dc8d2d4d5d" />
 
 The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 
